@@ -1,0 +1,7 @@
+CREATE TABLE Fornecedor (
+    FornecedorID INT PRIMARY KEY AUTO_INCREMENT,
+    Nome VARCHAR(100) NOT NULL,
+    CNPJ VARCHAR(20) NOT NULL UNIQUE,
+    Telefone VARCHAR(20),
+    Email VARCHAR(100)
+);cliente
